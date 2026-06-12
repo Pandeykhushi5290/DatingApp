@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingApp", "DatingApp\DatingApp.csproj", "{FD3BAB74-2B6A-4782-93E5-6116B0473611}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD3BAB74-2B6A-4782-93E5-6116B0473611}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD3BAB74-2B6A-4782-93E5-6116B0473611}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD3BAB74-2B6A-4782-93E5-6116B0473611}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD3BAB74-2B6A-4782-93E5-6116B0473611}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BC972B6E-B70A-4702-90AA-D40863066AFC}
+	EndGlobalSection
+EndGlobal
